@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  News shown in the Hungária Launcher. Newest post first.
+  News shown in the 586 MC Launcher. Newest post first.
   To add a post, copy an <item> block to the top of the list and edit it.
   The launcher shows the title, author (dc:creator), date (pubDate) and the HTML inside content:encoded.
 -->
@@ -8,14 +8,26 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Hungária hírek</title>
+    <title>586 MC hírek</title>
     <link>https://hungaria-launcher.vercel.app/</link>
-    <description>A Hungária szerver hírei</description>
+    <description>A 586 MC hálózat hírei</description>
     <language>hu</language>
 
     <item>
-      <title>Megérkezett a Hungária Launcher!</title>
+      <title>Üdv a 586 MC-n!</title>
       <link>https://hungaria-launcher.vercel.app/</link>
+      <dc:creator>586 MC</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0100</pubDate>
+      <content:encoded><![CDATA[
+        <p>A Hungária Launcherből <b>586 MC Launcher</b> lett! Mostantól a PentiumMC hálózatra visz: Lobby, SMP és Kingdoms, Minecraft 26.3-on, gyorsító modokkal (Sodium, Lithium, FerriteCore, EntityCulling, ImmediatelyFast).</p>
+        <p>Első belépéskor regisztrálj: <code>/register &lt;jelszó&gt; &lt;jelszó&gt;</code>, utána <code>/login &lt;jelszó&gt;</code>.</p>
+        <p>Miért 586? Az Intel ötödik generációs chipje i586 lett volna – amíg ki nem derült, hogy számot nem lehet levédeni, és Pentium lett belőle.</p>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>Megérkezett a Hungária Launcher!</title>
+      <link>https://hungaria-launcher.vercel.app/old/</link>
       <dc:creator>Hungária</dc:creator>
       <pubDate>Sun, 15 Nov 2026 22:00:00 +0100</pubDate>
       <content:encoded><![CDATA[

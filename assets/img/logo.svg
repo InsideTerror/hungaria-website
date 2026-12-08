@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- 586 MC mark: the PentiumMC chip (same geometry as the network's server icons) with "586" on the die. -->
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="124" y1="124" x2="900" y2="900">
+      <stop offset="0" stop-color="#5AB0FF"/>
+      <stop offset="1" stop-color="#9DE6FF"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#g)">
+    <!-- pins -->
+    <rect x="334" y="124" width="36" height="120" rx="12"/><rect x="422" y="124" width="36" height="120" rx="12"/>
+    <rect x="494" y="124" width="36" height="120" rx="12"/><rect x="582" y="124" width="36" height="120" rx="12"/>
+    <rect x="654" y="124" width="36" height="120" rx="12"/>
+    <rect x="334" y="780" width="36" height="120" rx="12"/><rect x="422" y="780" width="36" height="120" rx="12"/>
+    <rect x="494" y="780" width="36" height="120" rx="12"/><rect x="582" y="780" width="36" height="120" rx="12"/>
+    <rect x="654" y="780" width="36" height="120" rx="12"/>
+    <rect x="124" y="334" width="120" height="36" rx="12"/><rect x="124" y="422" width="120" height="36" rx="12"/>
+    <rect x="124" y="494" width="120" height="36" rx="12"/><rect x="124" y="582" width="120" height="36" rx="12"/>
+    <rect x="124" y="654" width="120" height="36" rx="12"/>
+    <rect x="780" y="334" width="120" height="36" rx="12"/><rect x="780" y="422" width="120" height="36" rx="12"/>
+    <rect x="780" y="494" width="120" height="36" rx="12"/><rect x="780" y="582" width="120" height="36" rx="12"/>
+    <rect x="780" y="654" width="120" height="36" rx="12"/>
+    <!-- package -->
+    <rect x="204" y="204" width="616" height="616" rx="76"/>
+  </g>
+  <rect x="244" y="244" width="536" height="536" rx="36" fill="#1F2346"/>
+  <circle cx="304" cy="304" r="20" fill="url(#g)"/>
+  <!-- "586" -->
+  <g fill="none" stroke="url(#g)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M398 410 H308 V494 H350 A60 60 0 0 1 350 614 H304"/>
+    <circle cx="512" cy="454" r="44"/>
+    <circle cx="512" cy="558" r="56"/>
+    <path d="M710 410 L618 540"/>
+    <circle cx="668" cy="558" r="56"/>
+  </g>
+</svg>
